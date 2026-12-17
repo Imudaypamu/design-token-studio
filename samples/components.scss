@@ -1,0 +1,16 @@
+$brand: #2563eb;
+$success: #16a34a;
+$warning: #f59e0b;
+
+.toast {
+  background: $brand;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-family: "Roboto Mono", monospace;
+  font-size: 12px;
+  &--success { background: $success; }
+  &--warning { background: $warning; color: #1f2937; }
+}
+.table th { color: #374151; padding: 8px 12px; font-size: 13px; }
+.table td { color: #4b5563; padding: 7px 12px; border-bottom: 1px solid #e5e7eb; }

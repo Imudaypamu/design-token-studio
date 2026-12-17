@@ -1,0 +1,37 @@
+{
+  "name": "design-token-studio",
+  "displayName": "Design Token Studio",
+  "description": "Audit the design system hiding in your CSS: palette by hue, near-duplicate colours (OKLab ΔE), WCAG contrast matrix, type scale, spacing grid, radii, shadows and CSS variables. Replace hard-coded colours with tokens and export to CSS variables, SCSS, Tailwind or W3C Design Tokens JSON.",
+  "version": "1.0.0",
+  "publisher": "imudaypamu",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": { "color": "#6a1b5d", "theme": "dark" },
+  "repository": { "type": "git", "url": "https://github.com/Imudaypamu/design-token-studio.git" },
+  "bugs": { "url": "https://github.com/Imudaypamu/design-token-studio/issues" },
+  "homepage": "https://github.com/Imudaypamu/design-token-studio#readme",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Visualization", "Linters", "Other"],
+  "keywords": ["design tokens", "design system", "css", "scss", "tailwind", "color palette", "contrast", "wcag", "css variables", "frontend"],
+  "main": "./extension.js",
+  "activationEvents": ["onLanguage:css", "onLanguage:scss", "onLanguage:less", "onLanguage:html"],
+  "contributes": {
+    "commands": [
+      { "command": "designTokens.open", "title": "Open Design Token Studio", "category": "Design Tokens", "icon": "$(symbol-color)" },
+      { "command": "designTokens.export", "title": "Export Design Tokens…", "category": "Design Tokens" }
+    ],
+    "menus": {
+      "editor/title": [{ "command": "designTokens.open", "when": "resourceLangId == css || resourceLangId == scss || resourceLangId == less", "group": "navigation@9" }]
+    },
+    "configuration": {
+      "title": "Design Token Studio",
+      "properties": {
+        "designTokens.include": { "type": "string", "default": "**/*.{css,scss,sass,less,html,vue,svelte,jsx,tsx,astro}", "description": "Files scanned for style values." },
+        "designTokens.maxFiles": { "type": "number", "default": 3000, "description": "Maximum files scanned." },
+        "designTokens.matrixSize": { "type": "number", "default": 10, "minimum": 2, "maximum": 20, "description": "Number of top colours in the contrast matrix." },
+        "designTokens.exportToFile": { "type": "boolean", "default": false, "description": "Save exports to a file instead of opening an untitled editor." }
+      }
+    }
+  },
+  "scripts": { "test": "node test/run.js", "package": "npx @vscode/vsce package" }
+}

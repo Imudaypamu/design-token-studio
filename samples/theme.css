@@ -1,0 +1,46 @@
+:root {
+  --brand-primary: #2563eb;
+  --brand-primary-dark: #1d4ed8;
+  --text-default: #111827;
+  --text-muted: #6b7280;
+  --surface: #ffffff;
+  --surface-alt: #f9fafb;
+  --danger: #dc2626;
+  --radius-card: 12px;
+  --legacy-accent: #9333ea;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 16px;
+  color: var(--text-default);
+  background: var(--surface);
+  line-height: 1.5;
+}
+
+h1 { font-size: 2.5rem; font-weight: 700; margin: 0 0 24px; }
+h2 { font-size: 30px; font-weight: bold; margin-bottom: 18px; }
+h3 { font-size: 1.25rem; font-weight: 600; }
+
+.btn-primary {
+  background-color: #2563eb;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+.btn-primary:hover { background-color: #2463ea; }
+.btn-secondary { background: #f3f4f6; color: #111827; padding: 10px 16px; border-radius: 8px; }
+.badge-error { background: rgba(220, 38, 38, 0.12); color: #dc2626; padding: 2px 6px; border-radius: 999px; }
+.card {
+  background: var(--surface);
+  border: 1px solid #e5e7eb;
+  border-radius: var(--radius-card);
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(17, 24, 39, 0.08);
+}
+.card-title { font-family: "Poppins", sans-serif; font-size: 20px; color: #111827; margin-bottom: 12px; }
+.muted { color: #6b7280; font-size: 14px; }
+.muted-2 { color: #6b7281; font-size: 13px; }
+.alert { color: #dc2626; background: #fef2f2; padding: 12px 14px; margin: 16px 0; }
+.sidebar { background: hsl(222, 47%, 11%); color: #e5e7eb; padding: 20px 15px; gap: 10px; }
