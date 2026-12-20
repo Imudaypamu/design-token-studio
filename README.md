@@ -1,5 +1,7 @@
 # 🎨 Design Token Studio
 
+© 2026 Imudaypamu · Source: [github.com/Imudaypamu/design-token-studio](https://github.com/Imudaypamu/design-token-studio)
+
 ![VS Code](https://img.shields.io/badge/VS%20Code-%5E1.85-007ACC?logo=visualstudiocode) ![License](https://img.shields.io/badge/license-MIT-green) ![Dependencies](https://img.shields.io/badge/runtime%20deps-0-brightgreen)
 
 **Every codebase already has a design system. It's just scattered across 400 hex codes.** Design Token Studio scans your stylesheets and components, shows the real palette, type scale and spacing in use, finds colours that are *almost* the same, checks contrast, and turns it all into clean design tokens.
@@ -101,5 +103,5 @@ Workflow: `feature/*` → `develop` → `release` → `main` (tagged `vX.Y.Z`).
 
 ## License
 
-[MIT](LICENSE) © Imudaypamu
+[MIT](LICENSE) · © 2026 Imudaypamu · Source: [github.com/Imudaypamu/design-token-studio](https://github.com/Imudaypamu/design-token-studio)
 <!-- common:end -->
